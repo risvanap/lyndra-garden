@@ -63,7 +63,7 @@ export function renderFooter() {
           <button type="button" class="cozy-legal-btn" data-policy="privacy">Privacy Policy</button>
           <button type="button" class="cozy-legal-btn" data-policy="shipping">Shipping Policy</button>
         </div>
-        <div>© 2026 LyndraGarden India. All Rights Reserved. &bull; Developed by <strong>Rishvan A P</strong></div>
+        <div class="cozy-footer-copy">© 2026 LyndraGarden India. All Rights Reserved. &bull; <span class="dev-credit">Developed by <strong>Rishvan A P</strong></span></div>
       </div>
     </div>
   `;

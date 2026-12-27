@@ -4443,3 +4443,7 @@ body,
     justify-content: center;
   }
 }
+
+.dev-credit {
+  white-space: nowrap;
+}
