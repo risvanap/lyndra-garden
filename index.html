@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LyndraGarden | Indoor Plants &amp; Cozy Living Sanctuaries India</title>
+  <meta name="description" content="Transform your cozy space into a green sanctuary with handpicked indoor plants, starter packs, handcrafted planters, and safe India-wide delivery at LyndraGarden." />
+
+  <!-- Open Graph / WhatsApp & Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LyndraGarden" />
+  <meta property="og:title" content="LyndraGarden | Nature's Touch For Your Cozy Space" />
+  <meta property="og:description" content="Handpicked indoor plants, bedroom calm combos &amp; artisan ceramic planters delivered safely across Kerala &amp; India. Free shipping over ₹999." />
+  <meta property="og:url" content="https://lyndra-garden.vercel.app/" />
+  <meta property="og:image" content="https://lyndra-garden.vercel.app/images/hero-sanctuary.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LyndraGarden | Indoor Plants India" />
+  <meta name="twitter:description" content="Handpicked indoor plants &amp; starter packs starting at ₹499." />
+  <meta name="twitter:image" content="https://lyndra-garden.vercel.app/images/hero-sanctuary.webp" />
+
+  <!-- Favicon icon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C88E56' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 2a10 10 0 0 1 10 10c0 5.5-4.5 10-10 10S2 17.5 2 12A10 10 0 0 1 12 2z'/><path d='M12 6v12'/><path d='M8 10c2 2 4 2 4 2s2 0 4-2'/></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/styles/main.css" />
+  <!-- Razorpay Checkout SDK (used when RAZORPAY_KEY_ID is configured in src/config/integrations.js) -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+</head>
+<body>
+  <div id="app">
+    <!-- Minimalist Navigation -->
+    <header id="site-header"></header>
+
+    <main>
+      <!-- Split Hero + From Our Garden To Your Door Strip -->
+      <section id="hero-section"></section>
+
+      <!-- Mood Cards: Calm & Relax / Energize & Enthuse -->
+      <section id="mood-section"></section>
+
+      <!-- Houseplant Heroes (Product Catalog) -->
+      <section id="catalog-section"></section>
+
+      <!-- Combo / Starter Packs -->
+      <section id="combos-section"></section>
+
+      <!-- Why You Need Houseplants (Warm Caramel Feature Band) -->
+      <section id="why-section"></section>
+
+      <!-- From Our Blog (Care Guides) -->
+      <section id="guides-section"></section>
+
+      <!-- What Our Happy Client Say (Reviews Slider) -->
+      <section id="reviews-section"></section>
+
+      <!-- Instagram Community Gallery -->
+      <section id="instagram-section"></section>
+
+      <!-- Botanical Matcher Quiz Modal Anchor -->
+      <section id="quiz-section" style="display:none;"></section>
+    </main>
+
+    <!-- Sage Footer -->
+    <footer id="site-footer"></footer>
+
+    <!-- Interactive Overlays -->
+    <div id="product-modal-container"></div>
+    <div id="cart-drawer-container"></div>
+    <div id="wishlist-drawer-container"></div>
+    <div id="checkout-modal-container"></div>
+    <div id="plant-doctor-container"></div>
+    <div id="toast-container"></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
